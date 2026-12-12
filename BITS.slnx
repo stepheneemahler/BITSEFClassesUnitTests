@@ -2,6 +2,7 @@
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
   </Folder>
+  <Project Path="BITSAPI/BITSAPI.csproj" />
   <Project Path="BITSEFClasses/BITSEFClasses.csproj" />
   <Project Path="BITSTests/BITSTests.csproj" />
 </Solution>

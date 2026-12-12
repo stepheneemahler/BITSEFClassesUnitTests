@@ -1,0 +1,6 @@
+@BITSAPI_HostAddress = http://localhost:5029
+
+GET {{BITSAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
