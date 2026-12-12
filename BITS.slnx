@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="BITSEFClasses/BITSEFClasses.csproj" />
+  <Project Path="BITSTests/BITSTests.csproj" />
+</Solution>
