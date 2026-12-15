@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BITS - Start a Batch</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="page">
+
+        <!-- Left side navigation menu -->
+        <nav class="sidebar">
+            <a href="#">Home</a>
+            <details open>
+                <summary>Brew</summary>
+                <a href="#" class="active">Batches</a>
+                <a href="#">Recipes</a>
+                <a href="#">Ingredients</a>
+                <a href="#">Shopping Lists</a>
+                <a href="#">Containers</a>
+            </details>
+            <details>
+                <summary>Sales</summary>
+            </details>
+            <details>
+                <summary>Admin</summary>
+            </details>
+            <details>
+                <summary>Packaging</summary>
+            </details>
+        </nav>
+
+        <!-- Main content: the Start a Batch form -->
+        <main class="content">
+            <h1>Start A Batch</h1>
+
+            <form>
+
+                <div class="form-row">
+
+                    <label for="recipe">Recipe</label>
+
+                    <select id="recipe" name="recipe">
+
+                        <option>Recipe A</option>
+
+                        <option>Recipe B</option>
+
+                        <option>Recipe C</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-row">
+
+                    <label for="equipment">Equipment</label>
+
+                    <select id="equipment" name="equipment">
+
+                        <option>Barrel A</option>
+
+                        <option selected>Barrel B</option>
+
+                        <option>Barrel C</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-row">
+
+                    <label for="volume">Volume</label>
+
+                    <input type="number" id="volume" name="volume" min="0" step="0.01">
+
+                </div>
+
+                <div class="form-row">
+
+                    <label for="startDate">Start Date</label>
+
+                    <input type="date" id="startDate" name="startDate">
+
+                </div>
+
+                <div class="form-row">
+
+                    <label for="completionDate">Completion Date</label>
+
+                    <input type="date" id="completionDate" name="completionDate">
+
+                </div>
+
+
+                <h2>Ingredients List</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ingredient</th>
+                            <th>Price Per Pound</th>
+                            <th>QTY (lbs)</th>
+                            <th>On Hand (lbs)</th>
+                            <th>Total Cost</th>
+                            <th>Remaining QTY after Brew</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Malt</td>
+                            <td>2.50</td>
+                            <td>20</td>
+                            <td>70</td>
+                            <td>50.00</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Orange Peel</td>
+                            <td>1.75</td>
+                            <td>10</td>
+                            <td>150</td>
+                            <td>17.50</td>
+                            <td>140</td>
+                        </tr>
+                        <tr>
+                            <td>Barley</td>
+                            <td>2.25</td>
+                            <td>70</td>
+                            <td>500</td>
+                            <td>157.50</td>
+                            <td>430</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+
+                <div class="actions">
+                    <p class="total">Total Batch Cost: <strong>$225.00</strong></p>
+                    <button type="submit" class="primary">Start Batch</button>
+                    <button type="reset">Cancel</button>
+                </div>
+
+            </form>
+        </main>
+
+    </div>
+</body>
+
+</html>

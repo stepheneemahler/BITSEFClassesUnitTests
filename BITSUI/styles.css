@@ -1,0 +1,133 @@
+/* ---------- Whole page ---------- */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Puts the sidebar and the main content side by side */
+.page {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+    width: 220px;
+    background-color: #2f3e46;
+    padding: 20px 0;
+}
+
+.sidebar a,
+.sidebar summary {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+/* Indent the links that sit under a section like Brew */
+.sidebar details a {
+    padding-left: 40px;
+}
+
+.sidebar a:hover,
+.sidebar summary:hover {
+    background-color: #52796f;
+}
+
+/* The page we're on right now */
+.sidebar a.active {
+    background-color: #c8963e;
+    font-weight: bold;
+}
+
+/* ---------- Main content ---------- */
+.content {
+    flex: 1;
+    padding: 20px 40px;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+/* Each label + box pair is one row */
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-row label {
+    width: 160px;
+    font-weight: bold;
+}
+
+.form-row select,
+.form-row input {
+    width: 260px;
+    box-sizing: border-box;
+    padding: 6px;
+    font-size: 1em;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+/* ---------- Ingredients table ---------- */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 900px;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #999;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #ccc;
+}
+
+/* Every other row gets a light gray stripe */
+tbody tr:nth-child(odd) {
+    background-color: #eee;
+}
+
+/* ---------- Total and buttons ---------- */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.total {
+    margin: 0;
+}
+
+button {
+    padding: 10px 40px;
+    font-size: 1em;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background-color: white;
+    cursor: pointer;
+}
+
+button.primary {
+    background-color: #c8963e;
+    color: white;
+    border-color: #c8963e;
+}
+
+button:hover {
+    opacity: 0.85;
+}
